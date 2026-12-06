@@ -21,7 +21,7 @@ Now there is a lot of machine learning learning materials out there, so why this
 
 ## What is the best online course to get into data science & AI?
 
-For now, my recommendation is to start with one of the courses offered by [Elements of AI](https://www.elementsofai.com/).
+For now, my recommendation is to start with one of the following courses.
 
 :::{.panel-tabset}
 ### Introduction to AI
@@ -36,6 +36,12 @@ For now, my recommendation is to start with one of the courses offered by [Eleme
 ![](elements-of-ai-2.png)
 
 [Building AI](https://buildingai.elementsofai.com/) is a free online course where you’ll learn about the actual algorithms that make creating AI methods possible. Some basic Python programming skills are recommended to get the most out of the course.
+
+### Ethics of AI
+
+![](ethics-of-ai.png)
+
+[Ethics of AI](https://ethics-of-ai.mooc.fi/) is a free online course created by the University of Helsinki. The course is for anyone who is interested in the ethical aspects of AI – we want to encourage people to learn what AI ethics means, what can and can’t be done to develop AI in an ethically sustainable way, and how to start thinking about AI from an ethical point of view.
 
 :::
 
