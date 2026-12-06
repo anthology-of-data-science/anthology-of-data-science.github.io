@@ -32,17 +32,17 @@ Cody Peterson
 
 Jan 25, 2024
 
-##### Data visualization with Vega-Altair
+##### Getting into Python
 
-I am a big fan of the Vega-Altair ecosystem for data visualization, because it not only helps me in creating appealing, interactive visualizations, but it also helps me to…
+How to get into Python, the most widely used programming language for data science.
 
 Daniel Kapitan
 
 Dec 21, 2023
 
-##### Getting into Python
+##### Data visualization with Vega-Altair
 
-How to get into Python, the most widely used programming language for data science.
+I am a big fan of the Vega-Altair ecosystem for data visualization, because it not only helps me in creating appealing, interactive visualizations, but it also helps me to…
 
 Daniel Kapitan
 
